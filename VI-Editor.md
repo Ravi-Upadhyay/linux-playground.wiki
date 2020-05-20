@@ -30,7 +30,7 @@ vi /path-of-file-to-start/
 
 ```bash
 vi -R /path-of-file-to-start/
-//alternative
+## alternative
 view /path-of-file-to-start/
 
 ```
