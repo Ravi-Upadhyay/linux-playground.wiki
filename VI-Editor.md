@@ -5,18 +5,18 @@ ___
 
 ## Index
 
-- [Starting vi](#start)
-- [Operation modes](#op-mode)
+- [Starting Vi](#start)
+- [Operation Modes](#op-mode)
   - Command mode
   - Insert mode
-- [Cheat sheet](#Cheat sheet)
+- [Cheat Sheet](#cheat-sheet)
 - [Resources Over Web](#resources)
 - [To do list](#to-do)
 
 ___
 
 
-## Starting vi<a name="start"></a>
+## Starting Vi<a name="start"></a>
 
 1. **Start Editing New/Existing File**
 
@@ -38,7 +38,7 @@ view /path-of-file-to-start/
 ```
 ___
 
-## Operation modes<a name="op-mode"></a>
+## Operation Modes<a name="op-mode"></a>
 
 - There are two operation modes.
   1. __Command Mode:__ Everything you type is basically a command. To perform administrative tasks `cut`, `copy`, `paste`, `save`, `find & replace` and `move across`.
@@ -48,7 +48,7 @@ ___
 
 ___
 
-## Best Practices<a name="best-practices"></a>
+## Cheat Sheet<a name="cheat-sheet"></a>
 
 1. <!-- link/list the best practices related to this -->
 
