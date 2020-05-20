@@ -4,22 +4,20 @@
 
 ___
 
-## Notes
+## Notes (Cheatsheet)
 
 |#    |Purpose/Function           |Command                                                                      |
 |:----|:--------------------------|:----------------------------------------------------------------------------|
 |1.   |Start Editing File         |`vi /path/file-name.ext`                                                     |
-|2.   |Start Editing (read only)  |`vi -R /path/file-name.ext` \n`view /path/file-name.ext`                     |
+|2.   |Start Editing (read only)  |`vi -R /path/file-name.ext` or `view /path/file-name.ext`                    |
 ___
 
-## Index
+## Explanation Index
 
 - [Starting Vi](#start)
-- [Quit Vi](#quit)
 - [Operation Modes](#op-mode)
   - Command mode
   - Insert mode
-- [Cheat Sheet](#cheat-sheet)
 - [Resources Over Web](#resources)
 - [To do list](#to-do)
 
@@ -33,23 +31,6 @@ ___
 - In case file already exists, will open that. Otherwise will create a new file.
 - `tilde(~)` symbol represents unused line. If it is not, then there might be some space or new-line character or some other non-viewable character present in that line.
 
-```bash
-vi /path-of-file-to-start/
-```
-2. **Open file in only read-only mode**
-
-- Only difference in this case that file will be opened in read-only mode.
-
-```bash
-vi -R /path-of-file-to-start/
-## alternative
-view /path-of-file-to-start/
-
-```
-___
-
-## Quit Vi<a name="quit"></a>
-
 ___
 
 ## Operation Modes<a name="op-mode"></a>
@@ -59,17 +40,6 @@ ___
   2. __Insert Mode:__ Everything you type is interpreted as input and inserted into the file. 
 - You always start in `Command Mode`. You can switch to the `Input Mode` and vice-versa. Tapping `i(keyboard)` will get you into `Input Mode`. Tapping `Esc(keyboard)` again will get you into `Command Mode`.
 > Tip: Double tap `Esc(keyboard)` anytime if not sure of any mode to get back to `Command Mode`
-
-___
-
-## Cheat Sheet<a name="cheat-sheet"></a>
-
-```bash
-# 1. Start editing
-vi /path-to-file/
-# 2. Start (read-only)
-vi -R /path-to-file/
-```
 
 ___
 
