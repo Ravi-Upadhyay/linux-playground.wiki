@@ -1,6 +1,6 @@
 # Working with vi editor
 
-`vi/vim` (vi improved) is very common terminal based editor among unix operating systems. It is lightweight and comparatively easy to use. Another such popular utility is `nano`.
+`vi/vim` (vi improved) is very common terminal based editor among UNIX operating systems. It is lightweight and comparatively easy to use. Another such popular utility is `nano`.
 ___
 
 ## Index
@@ -15,8 +15,9 @@ ___
 
 ## Starting vi<a name="start"></a>
 
+1. **Start Editing New/Existing File**
 ```bash
-vi /path/
+vi /path-of-file-to-start/
 ```
 
 ___
