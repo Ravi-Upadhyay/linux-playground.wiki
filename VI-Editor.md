@@ -6,10 +6,10 @@ ___
 
 ## Notes
 
-|#    |Purpose/Function    |Command                                                          |
-|:----|:-------------------|:----------------------------------------------------------------|
-|1.   |Start Editing File  |`vi /path/file-name.ext`                                         |
-
+|#    |Purpose/Function           |Command                                                                      |
+|:----|:--------------------------|:----------------------------------------------------------------------------|
+|1.   |Start Editing File         |`vi /path/file-name.ext`                                                     |
+|2.   |Start Editing (read only)  |`vi -R /path/file-name.ext` \n`view /path/file-name.ext`                     |
 ___
 
 ## Index
