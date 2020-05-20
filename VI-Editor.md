@@ -1,12 +1,39 @@
-vi is a command based text editor available in unix operating systems
+# Working with vi editor
 
+`vi/vim` (vi improved) is very common terminal based editor among unix operating systems. It is lightweight and comparatively easy to use. Another such popular utility is `nano`.
 ___
 
 ## Index
 
+- [Starting vi](#start)
+- [Best practices](#best-practices)
+- [Resources Over Web](#resources)
+- [To do list](#to-do)
+
 ___
 
-## Online Resources
+
+## Starting vi<a name="start"></a>
+
+```bash
+vi /path/
+```
+
+___
+
+## Best Practices<a name="best-practices"></a>
+
+1. <!-- link/list the best practices related to this -->
+
+___
+
+## Resources Over Web<a name="resources"></a>
 
 1. [Tutorial Point Tutorial](https://www.tutorialspoint.com/unix/unix-vi-editor.htm)
 2. [Beginner's guide - How to Geek](https://www.howtogeek.com/102468/a-beginners-guide-to-editing-text-files-with-vi/)
+
+___
+
+## To do list<a name="to-do"></a>
+
+1. <!-- list of the to do points about this document, till the document is not completed -->
