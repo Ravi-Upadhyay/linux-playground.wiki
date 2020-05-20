@@ -1,0 +1,1 @@
+vi is a command based text editor available in unix operating systems
