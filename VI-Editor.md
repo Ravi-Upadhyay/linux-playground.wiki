@@ -10,6 +10,11 @@ ___
 |:----|:--------------------------|:----------------------------------------------------------------------------|
 |1.   |Start Editing File         |`vi /path/file-name.ext`                                                     |
 |2.   |Start Editing (read only)  |`vi -R /path/file-name.ext` or `view /path/file-name.ext`                    |
+|3.   |Switching Operation modes  |Insert Mode: `i` and Command Mode: `esc`                                     |
+|4.   |Quit (without saving)      |Simple Quit: `:q` Quit ignoring changes made: `:q!`                          |
+|5.   |Save or Save and Quit      |Only Save: `:w` Save and Quit: `:wq` or `ZZ`                                 |
+|6.   |Save (different file)      |`:w file-name`                                                               |
+
 ___
 
 ## Explanation Index
