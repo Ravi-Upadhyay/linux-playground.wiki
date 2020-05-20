@@ -6,6 +6,7 @@ ___
 ## Index
 
 - [Starting vi](#start)
+- [Operation modes](#op-mode)
 - [Best practices](#best-practices)
 - [Resources Over Web](#resources)
 - [To do list](#to-do)
@@ -23,6 +24,19 @@ ___
 ```bash
 vi /path-of-file-to-start/
 ```
+2. **Open file in only read-only mode**
+
+- Only difference in this case that file will be opened in read-only mode.
+
+```bash
+vi -R /path-of-file-to-start/
+//alternative
+view /path-of-file-to-start/
+
+```
+___
+
+## Operation modes<a name="op-mode"></a>
 
 ___
 
