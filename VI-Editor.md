@@ -50,7 +50,12 @@ ___
 
 ## Cheat Sheet<a name="cheat-sheet"></a>
 
-1. <!-- link/list the best practices related to this -->
+```bash
+# 1. Start editing
+vi /path-to-file/
+# 2. Start (read-only)
+vi -R /path-to-file/
+```
 
 ___
 
