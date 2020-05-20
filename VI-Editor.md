@@ -16,6 +16,8 @@ ___
 ## Starting vi<a name="start"></a>
 
 1. **Start Editing New/Existing File**
+- It opens file if it is existing already
+- Creates new file if it does not exist
 ```bash
 vi /path-of-file-to-start/
 ```
