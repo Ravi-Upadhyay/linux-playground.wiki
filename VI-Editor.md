@@ -40,10 +40,13 @@ ___
 
 ## Operation modes<a name="op-mode"></a>
 
-There are two operation modes.
-1. __Command Mode:__ Everything you type is basically a command. To perform administrative tasks `cut`, `copy`, `paste`, `save`, `find & replace` and `move across`.
-2. __Insert Mode:__ Everything you type is interpreted as input and inserted into the file. 
-
+- There are two operation modes.
+  1. __Command Mode:__ Everything you type is basically a command. To perform administrative tasks `cut`, `copy`, `paste`, `save`, `find & replace` and `move across`.
+  2. __Insert Mode:__ Everything you type is interpreted as input and inserted into the file. 
+- You always start in `Command Mode`. You can go into `Input Mode` by pressing `i-key`. Pressing `Esc-key` will bring you back in `Command Mode`. If not sure always you can `Double tap Esc-key` to return to `Command Mode`.
+- Useful Commands: 
+  - `:w` command is used to save the content.
+  - `:q` command is used to quit. They can be used together to for example to save and quit you can use `:wq`
 ___
 
 ## Best Practices<a name="best-practices"></a>
