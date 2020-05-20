@@ -7,6 +7,8 @@ ___
 
 - [Starting vi](#start)
 - [Operation modes](#op-mode)
+  - Command mode
+  - Insert mode
 - [Best practices](#best-practices)
 - [Resources Over Web](#resources)
 - [To do list](#to-do)
@@ -37,6 +39,10 @@ view /path-of-file-to-start/
 ___
 
 ## Operation modes<a name="op-mode"></a>
+
+There are two operation modes.
+1. __Command Mode:__ Everything you type is basically a command. To perform administrative tasks `cut`, `copy`, `paste`, `save`, `find & replace` and `move across`.
+2. __Insert Mode:__ Everything you type is interpreted as input and inserted into the file. 
 
 ___
 
