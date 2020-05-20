@@ -16,8 +16,10 @@ ___
 ## Starting vi<a name="start"></a>
 
 1. **Start Editing New/Existing File**
-- It opens file if it is existing already
-- Creates new file if it does not exist
+
+- In case file already exists, will open that. Otherwise will create a new file.
+- `tilde(~)` symbol represents unused line. If it is not, then there might be some space or new-line character or some other non-viewable character present in that line.
+
 ```bash
 vi /path-of-file-to-start/
 ```
