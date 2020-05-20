@@ -6,6 +6,7 @@ ___
 ## Index
 
 - [Starting Vi](#start)
+- [Quit Vi](#quit)
 - [Operation Modes](#op-mode)
   - Command mode
   - Insert mode
@@ -36,6 +37,10 @@ vi -R /path-of-file-to-start/
 view /path-of-file-to-start/
 
 ```
+___
+
+## Quit Vi<a name="quit"></a>
+
 ___
 
 ## Operation Modes<a name="op-mode"></a>
