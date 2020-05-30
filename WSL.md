@@ -12,6 +12,6 @@ ___
 
 ## Useful Commands
 
-|Command Name            |Command                                     |Description                                       |
-|:-----------------------|:-------------------------------------------|:-------------------------------------------------|                      
-|list Linux distros      |`wsl -l -v`                                 |List installed Linux distros with WSL version     |
+|#   |Command                                     |Description                                                           |
+|:---|:-------------------------------------------|:---------------------------------------------------------------------|                      
+|1.  |`wsl -l -v`                                 |List installed Linux distros with WSL version they using              |
