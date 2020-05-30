@@ -16,6 +16,7 @@ ___
 |#   |Command                                     |Description                                                           |
 |:---|:-------------------------------------------|:---------------------------------------------------------------------|                      
 |1.  |`wsl -l -v`                                 |List installed Linux distros with WSL version they using              |
+|2.  |`wsl --set-version <distro> <version>`      |Change which WSL version distro uses, i.e.`wsl --set-version ubuntu 2`|
 
 ## Useful Resources Over Web
 
