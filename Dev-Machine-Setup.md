@@ -7,8 +7,9 @@ ___
 
 # Softwares/Packages
 
-- git
+- Git
 - Google chrome
 - Node/using nvm
 - Apache (Server)
 - MySQL
+- 
