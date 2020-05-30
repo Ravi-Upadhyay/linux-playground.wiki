@@ -7,6 +7,7 @@ ___
 ## Index
 
  - Useful Commands
+ - Useful Resources over web
 
 ___
 
