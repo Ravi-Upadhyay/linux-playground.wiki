@@ -7,7 +7,7 @@ ___
 ## Index
 
  - Useful Commands
- - Useful Resources over web
+ - Useful Resources Over Web
 
 ___
 
@@ -16,3 +16,7 @@ ___
 |#   |Command                                     |Description                                                           |
 |:---|:-------------------------------------------|:---------------------------------------------------------------------|                      
 |1.  |`wsl -l -v`                                 |List installed Linux distros with WSL version they using              |
+
+## Useful Resources Over Web
+
+- [Video! What's new in WSL2](https://www.youtube.com/watch?v=MrZolfGm8Zk)
