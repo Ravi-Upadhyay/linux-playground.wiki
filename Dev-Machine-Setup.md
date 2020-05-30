@@ -18,4 +18,9 @@ sudo apt-get install apache2
 sudo service apache2 start
 ```
 - MySQL
+```bash
+# Install mysql-server
+sudo apt-get install mysql-server
+
+```
 - 
