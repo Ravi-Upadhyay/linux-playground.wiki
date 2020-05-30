@@ -19,4 +19,4 @@ ___
 
 ## Useful Resources Over Web
 
-- [Video! What's new in WSL2](https://www.youtube.com/watch?v=MrZolfGm8Zk)
+- [Video - What's new in WSL2](https://www.youtube.com/watch?v=MrZolfGm8Zk)
