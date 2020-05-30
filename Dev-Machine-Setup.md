@@ -14,6 +14,7 @@ ___
 ```bash
 # Install apache2 server
 sudo apt-get install apache2
+# Starting apache2 server
 sudo service apache2 start
 ```
 - MySQL
