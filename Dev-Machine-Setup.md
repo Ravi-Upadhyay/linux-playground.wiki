@@ -23,4 +23,5 @@ sudo service apache2 start
 sudo apt-get install mysql-server
 
 ```
+[Detailed Setup Guide](https://www.digitalocean.com/community/tutorials/how-to-install-mysql-on-ubuntu-18-04)
 - 
