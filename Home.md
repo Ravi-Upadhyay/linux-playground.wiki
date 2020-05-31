@@ -10,5 +10,7 @@ ___
 
 ## What is Linux
 
-- `Unix` was originally developed in __1969__ by a group of AT&T employees __Ken Thompson__, __Dennis Ritchie__, __Douglas McIlroy__, and __Joe Ossanna__ at __Bell Labs__.
+- __Unix__ was originally developed in __**1969**__ by a group of AT&T employees __Ken Thompson__, __Dennis Ritchie__, __Douglas McIlroy__, and __Joe Ossanna__ at __Bell Labs__.
+- There are various Unix variants available in the market. Solaris Unix, AIX, HP Unix and BSD are a few examples.
+- Linux
 
