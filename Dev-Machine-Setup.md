@@ -25,8 +25,7 @@ sudo apt install mysql-server
 # Configuring MySQL
 sudo mysql_secure_installation
 ```
-    - [Detailed Setup Guide](https://www.digitalocean.com/community/tutorials/how-to-install-mysql-on-ubuntu-18-04)
-    - 
+
 ___
 
 # Todo List
@@ -36,4 +35,5 @@ ___
 
 # Resources over web
 
+1. [Detailed Setup Guide](https://www.digitalocean.com/community/tutorials/how-to-install-mysql-on-ubuntu-18-04)
 
