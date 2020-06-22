@@ -22,3 +22,4 @@ ___
 ## Useful Resources Over Web
 
 - [Video - What's new in WSL2](https://www.youtube.com/watch?v=MrZolfGm8Zk)
+- [WSL, Guide to use linux and filesystem](https://docs.microsoft.com/en-us/learn/modules/get-started-with-windows-subsystem-for-linux/3-integration-between-linux-and-windows)
