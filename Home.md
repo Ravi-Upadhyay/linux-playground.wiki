@@ -6,6 +6,7 @@ ___
 
 - What is Linux
 - Families of distribution
+- External Links
 
 ___
 
@@ -15,8 +16,18 @@ ___
 - There are various Unix variants available in the market. Solaris Unix, AIX, HP Unix and BSD are a few examples.
 - **Linux** is also a version of Unix, that is freely available. 
 
+___
+
 ## Families of distribution
 
 1. Red hat family system (including CentOS and Fedora)
 2. SUSE family system (including openSUSE)
 3. Debian family system (including Ubuntu and Linux mint)
+
+___
+
+## External Links
+
+1. [List of Linux Distributions](https://lwn.net/Distributions/)
+
+
