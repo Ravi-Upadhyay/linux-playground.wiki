@@ -1,8 +1,8 @@
 ## Index
 
-- [Utility Commands](#utility-commands)
+- Utility Commands
 
-## Utility commands<a name="utility-commands"></a>
+## Utility commands:
 
 1. `pwd` -> print working directory.
 2. `ls` -> show files and folders in current directory. `ls-a` will also show the hidden ones.
