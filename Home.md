@@ -24,7 +24,10 @@ ___
 2. SUSE family system (including openSUSE)
 3. Debian family system (including Ubuntu and Linux mint)
 
+For the complete details about the different distributions: [Linux Distributions in Detail](https://github.com/Ravi-Upadhyay/linux-playground/blob/master/LFS101x_Introduction_to_Linux/01_Linux_Distributions.md)
+
 ![Linux_Distribution](https://github.com/Ravi-Upadhyay/linux-playground/blob/master/LFS101x_Introduction_to_Linux/Assets/Linux_Distribution.png)
+
 ___
 
 ## External Links
