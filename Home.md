@@ -13,11 +13,14 @@ ___
 
 ## What is Linux
 
+> Linux borrows heavily from the well-established UNIX operating system. It was written to be a free and open source system to be used in place of UNIX, which at the time was designed for computers much more powerful than PCs and was quite expensive.
+
 - __Unix__ was originally developed in __1969__ by a group of AT&T employees _Ken Thompson, Dennis Ritchie, Douglas McIlroy, and Joe Ossanna_ at Bell Labs.
 - There are various Unix variants available in the market. Solaris Unix, AIX, HP Unix and BSD are a few examples.
 - **Linux** is also a version of Unix, that is freely available. 
-
-> Linux borrows heavily from the well-established UNIX operating system. It was written to be a free and open source system to be used in place of UNIX, which at the time was designed for computers much more powerful than PCs and was quite expensive.
+- Linux accesses many features and services through files and file-like objects.
+- Linux is a fully multi-tasking, multi-user operating system, with built-in networking and service processes known as daemons.
+- Linux is developed by a loose confederation of developers from all over the world, collaborating over the Internet, with Linus Torvalds at the head. Technical skill and a desire to contribute are the only qualifications for participating.
 
 ___
 
@@ -33,7 +36,7 @@ For the complete details about the different distributions: [Linux Distributions
 
 ___
 
-## Inportant Terminologies
+## Important Terminologies
 
 1. __Kernel:__ The kernel is considered the brain of the Linux operating system. It controls the hardware and makes the hardware interact with the applications.
 2. __Distribution:__ A distribution also known as Distros is a collection of programs combined with the Linux kernel to make up a Linux-based operating system.
