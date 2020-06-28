@@ -5,8 +5,9 @@ ___
 ## Index
 
 - What is Linux
-- Families of distribution
+- Families of Distributions
 - Important Terminologies
+- Booting Process
 - External Links
 
 ___
@@ -24,7 +25,7 @@ ___
 
 ___
 
-## Families of distribution
+## Families of Distributions
 
 1. Red hat family system (including CentOS and Fedora)
 2. SUSE family system (including openSUSE)
@@ -47,6 +48,18 @@ ___
 7. __Desktop environment:__ The desktop environment is a graphical user interface on top of the operating system. GNOME, KDE, Xfce and Fluxbox are some examples of the desktop environment.
 8. __Command line:__ The command line is an interface for typing commands on top of the operating system.
 8. __Shell:__ The Shell is the command line interpreter that interprets the command line input and instructs the operating system to perform any necessary tasks and commands. For example, `bash`, `tcsh` and `zsh`.
+
+___
+
+## Booting Process
+
+![Linux_Boot_Process](https://github.com/Ravi-Upadhyay/linux-playground/blob/master/LFS101x_Introduction_to_Linux/Assets/Linux_Boot_Process.jpg)
+
+For the detailed understanding read this: [Linux Boot Process](https://github.com/Ravi-Upadhyay/linux-playground/blob/master/LFS101x_Introduction_to_Linux/02_Linux_Boot_Process.md)
+
+- After booting process, Kernel initiates the `init` process `/sbin/init`. This then become initial process and that starts another process to get the system running. 
+- `systemd` Systems with `systemd` start up faster than those with earlier `init` methods. This is largely because it replaces a serialized set of steps with aggressive parallelization techniques, which permits multiple services to be initiated simultaneously.
+- `/sbin/init` now just points `/lib/sysetmd/systemd`.
 
 ___
 
