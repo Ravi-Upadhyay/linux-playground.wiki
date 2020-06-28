@@ -19,5 +19,5 @@ ___
 
 |#   |Command Family|Command |Description|Examples|Comments|
 |:---|:-------------|:-------|:----------|:-------|:-------|
-|1.  |systemd/systemctl|`sudo systemctl start|stop|restart <service>`|Starting, stopping, restarting a service (using nfs as an example) on a currently running system|`sudo systemctl start nfs.service`|In most cases `.service` can be omitted.|
+|1.  |systemd/systemctl|`sudo systemctl start&#124;stop|restart <service>`|Starting, stopping, restarting a service (using nfs as an example) on a currently running system|`sudo systemctl start nfs.service`|In most cases `.service` can be omitted.|
 |2.  |systemd/systemctl|`sudo systemctl enable|disable <service>`| Enabling or disabling a system service from starting up at system boot | `sudo systemctl enable nfs.service`|In most cases `.service` can be omitted.|
