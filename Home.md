@@ -9,6 +9,7 @@ ___
 - Important Terminologies
 - Booting Process
 - File System
+- The Command Line
 - External Links
 
 ___
@@ -74,6 +75,12 @@ Different types of filesystems supported by Linux:
 - Special purpose filesystems: procfs, sysfs, tmpfs, squashfs, debugfs, etc.
 
 For the detailed understanding read this: [Linux Filesystem](https://github.com/Ravi-Upadhyay/linux-playground/blob/master/LFS101x_Introduction_to_Linux/03_Linux_Filesystem.md)
+
+___
+
+## The Command Line
+
+For the detailed understanding read this: [Linux Command Line](https://github.com/Ravi-Upadhyay/linux-playground/blob/master/LFS101x_Introduction_to_Linux/04_Linux_CommandLine.md)
 
 ___
 
