@@ -8,6 +8,7 @@ ___
 - Families of Distributions
 - Important Terminologies
 - Booting Process
+- File System
 - External Links
 
 ___
@@ -60,6 +61,19 @@ For the detailed understanding read this: [Linux Boot Process](https://github.co
 - After booting process, Kernel initiates the `init` process `/sbin/init`. This then become initial process and that starts another process to get the system running. 
 - `systemd` Systems with `systemd` start up faster than those with earlier `init` methods. This is largely because it replaces a serialized set of steps with aggressive parallelization techniques, which permits multiple services to be initiated simultaneously.
 - `/sbin/init` now just points `/lib/sysetmd/systemd`.
+
+___
+
+## File System
+
+Different types of filesystems supported by Linux:
+
+- Conventional disk filesystems: ext2, ext3, ext4, XFS, Btrfs, JFS, NTFS, etc.
+- Flash storage filesystems: ubifs, JFFS2, YAFFS, etc.
+- Database filesystems
+- Special purpose filesystems: procfs, sysfs, tmpfs, squashfs, debugfs, etc.
+
+For the detailed understanding read this: [Linux Filesystem](https://github.com/Ravi-Upadhyay/linux-playground/blob/master/LFS101x_Introduction_to_Linux/03_Linux_Filesystem.md)
 
 ___
 
