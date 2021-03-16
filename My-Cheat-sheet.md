@@ -20,14 +20,15 @@ ___
 |2.  |Accessing Directories|`cd ~` or `cd`   |change to home directory| `cd ~`||
 |3.  |Accessing Directories|`cd -`   |Change to previous directory (- (minus))| `cd -`||
 |4.  |Accessing Directories|`echo $HOME`   |$HOME holds the home directory path| `echo $HOME`||
-|5.  |              |`ls -[flags]`|show files and folders in current directory, have many flags| `ls-a`|`-a` flagwill also show the hidden ones|
-|6.  |              |`history`|shows the history of commands issued.|`history`||
-|7.  |              |`man <command>`  |Very extensive documentation of linux commands (Manual)|`man systemctl`|| 
-|8.  |Working with files|`cat [file]`  |Used to type output a file (or combine files)|`man abc.conf`||
-|9.  |Working with files|`head [file]`  |Used to show first few lines of the file|`head abc.conf`||
-|10. |Working with files|`tail [file]`  |Used to show last few lines of the file|`tail abc.conf`||
-|11. |Locating Applications|`which [app_name]`  |Utility to locate programs|`which diff`|To know more [Read here](https://github.com/Ravi-Upadhyay/linux-playground/blob/master/LFS101x_Introduction_to_Linux/04_Linux_CommandLine.md)|
-|12. |Locating Applications|`whereis [app_name]`  |Looks for packages in broader range of system directories|`whereis diff`||
+|5.  |Exploring File System|`ls -[flags]`|show files and folders in current directory, have many flags| `ls-a`|`-a` flagwill also show the hidden ones|
+|6.  |Exploring File System|`tree -[flags]`|shows the tree structure of the file system| `tree -d`|`-d` view just the directories suppress listing file names|
+|7.  |              |`history`|shows the history of commands issued.|`history`||
+|8.  |              |`man <command>`  |Very extensive documentation of linux commands (Manual)|`man systemctl`|| 
+|9.  |Working with files|`cat [file]`  |Used to type output a file (or combine files)|`man abc.conf`||
+|10. |Working with files|`head [file]`  |Used to show first few lines of the file|`head abc.conf`||
+|11. |Working with files|`tail [file]`  |Used to show last few lines of the file|`tail abc.conf`||
+|12. |Locating Applications|`which [app_name]`  |Utility to locate programs|`which diff`|To know more [Read here](https://github.com/Ravi-Upadhyay/linux-playground/blob/master/LFS101x_Introduction_to_Linux/04_Linux_CommandLine.md)|
+|13. |Locating Applications|`whereis [app_name]`  |Looks for packages in broader range of system directories|`whereis diff`||
 
 ___
 
