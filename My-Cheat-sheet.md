@@ -7,6 +7,7 @@ ___
 ## Index
 
 - Basic Utilities
+- Maintainance Related
 - System and Services
 
 ___
@@ -22,6 +23,15 @@ ___
 |5.  |Working with files|`cat [file]`  |Used to type output a file (or combine files)|`man abc.conf`||
 |6.  |Working with files|`head [file]`  |Used to show first few lines of the file|`head abc.conf`||
 |7.  |Working with files|`tail [file]`  |Used to show last few lines of the file|`tail abc.conf`||
+___
+
+## Maintainance Related:
+
+|#   |Command Family|Command |Description|Examples|Comments|
+|:---|:-------------|:-------|:----------|:-------|:-------|
+|1.  |shutdown      |`shutdown -h` |halt or power off the system| `sudo shutdown -h 10:00 "Shut down for the scheduled maintenance"`|When using multi-user system, notify all the users prior to shutdown|
+|2.  |shutdown      |`shutdown -r` |reboot the system| `sudo shutdown -r`|Should always use shutdown command for reboot [Read More](https://github.com/Ravi-Upadhyay/linux-playground/blob/master/LFS101x_Introduction_to_Linux/04_Linux_CommandLine.md)|
+
 ___
 
 ## System and Services:
