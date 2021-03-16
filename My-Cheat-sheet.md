@@ -34,7 +34,7 @@ ___
 |:---|:-------------|:-------|:----------|:-------|:-------|
 |1.  |shutdown      |`shutdown -h` |halt or power off the system| `sudo shutdown -h 10:00 "Shut down for the scheduled maintenance"`|When using multi-user system, notify all the users prior to shutdown|
 |2.  |shutdown      |`shutdown -r` |reboot the system| `sudo shutdown -r`|Should always use shutdown command for reboot [Read More](https://github.com/Ravi-Upadhyay/linux-playground/blob/master/LFS101x_Introduction_to_Linux/04_Linux_CommandLine.md)|
-
+|3.  |shutdown      |`shutdown -c` |cancel the pending shutdown when used with time| `sudo shutdown -c`||
 ___
 
 ## System and Services:
