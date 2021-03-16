@@ -23,6 +23,9 @@ ___
 |5.  |Working with files|`cat [file]`  |Used to type output a file (or combine files)|`man abc.conf`||
 |6.  |Working with files|`head [file]`  |Used to show first few lines of the file|`head abc.conf`||
 |7.  |Working with files|`tail [file]`  |Used to show last few lines of the file|`tail abc.conf`||
+|8.  |Locating Applications|`which [app_name]`  |Utility to locate programs|`which diff`|To know more [Read here](https://github.com/Ravi-Upadhyay/linux-playground/edit/master/LFS101x_Introduction_to_Linux/04_Linux_CommandLine.md)|
+|9.  |Locating Applications|`whereis [app_name]`  |Looks for packages in broader range of system directories|`whereis diff`||
+
 ___
 
 ## Maintainance Related:
