@@ -15,6 +15,9 @@ ___
 - Turning off Graphical Desktop
 - System Maintenance - Shutdown Command
 - Locating Applications
+- Links
+  - Hard Link
+  - Soft Link
 
 ___
 
