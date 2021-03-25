@@ -39,6 +39,8 @@ ___
 |3. |Working with files|`less [file]`  |Used to type output a file, used for long files |`less abc.conf`| With pagination, also possible to search. For options [Read Here](https://github.com/Ravi-Upadhyay/linux-playground/wiki/The-Command-Line:-Working-with-Files)|
 |4. |Working with files|`head [file]`  |Used to show first few lines of the file|`head abc.conf`|By default outputs 10 lines to change that behavior use 'head -15 abc.conf'|
 |5. |Working with files|`tail [file]`  |Used to show last few lines of the file|`tail abc.conf`|By default outputs 10 lines to change that behavior use 'head -15 abc.conf'|
+|6. |Working with files|`mv [file_name] [new_file_name]`  |Used to move as well as rename file name|`mv file1 new_file1`; `mv file1 abc/file1`| When using same location, it will rename existing file|
+|7. |Working with files|`rm -[flags] [file_name]`  |Remove file|`rm file1` ; `rm -f file1` ; `rm -i file1`| `-f` flag stands for forcefully and `-i` stands for interactive|
 
 ### Searching/Looking for information
 
