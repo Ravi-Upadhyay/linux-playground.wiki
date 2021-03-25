@@ -30,17 +30,23 @@ ___
 
 ### Working with files
 
+|#   |Command Family|Command |Description|Examples|Comments|
+|:---|:-------------|:-------|:----------|:-------|:-------|
 |1.  |Working with files|`cat [file]`  |Used to type output a file (or combine files)|`man abc.conf`||
 |2. |Working with files|`head [file]`  |Used to show first few lines of the file|`head abc.conf`||
 |3. |Working with files|`tail [file]`  |Used to show last few lines of the file|`tail abc.conf`||
 
 ### Searching/Looking for information
 
+|#   |Command Family|Command |Description|Examples|Comments|
+|:---|:-------------|:-------|:----------|:-------|:-------|
 |1. |Locating Applications|`which [app_name]`  |Utility to locate programs|`which diff`|To know more [Read here](https://github.com/Ravi-Upadhyay/linux-playground/blob/master/LFS101x_Introduction_to_Linux/04_Linux_CommandLine.md)|
 |2. |Locating Applications|`whereis [app_name]`  |Looks for packages in broader range of system directories|`whereis diff`||
 
 ### General maintenance
 
+|#   |Command Family|Command |Description|Examples|Comments|
+|:---|:-------------|:-------|:----------|:-------|:-------|
 |1.  |              |`history`|shows the history of commands issued.|`history`||
 |2.  |              |`man <command>`  |Very extensive documentation of linux commands (Manual)|`man systemctl`|| 
 |3.  |shutdown      |`shutdown -h` |halt or power off the system| `sudo shutdown -h 10:00 "Shut down for the scheduled maintenance"`|When using multi-user system, notify all the users prior to shutdown|
