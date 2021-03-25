@@ -33,9 +33,10 @@ ___
 |#   |Command Family|Command |Description|Examples|Comments|
 |:---|:-------------|:-------|:----------|:-------|:-------|
 |1. |Working with files|`cat [file]`  |Used to type output a file (or combine files)|`man abc.conf`| For long files you cannot scroll|
-|2. |Working with files|`less [file]`  |Used to type output a file, used for long files |`less abc.conf`| With pagination, also possible to search. For options [Read Here]()|
-|3. |Working with files|`head [file]`  |Used to show first few lines of the file|`head abc.conf`|By default outputs 10 lines to change that behavior use 'head -15 abc.conf'|
-|4. |Working with files|`tail [file]`  |Used to show last few lines of the file|`tail abc.conf`|By default outputs 10 lines to change that behavior use 'head -15 abc.conf'|
+|2. |Working with files|`tac [file]`  |Used to look at a file backwards, starting with the last line.)|`man abc.conf`| For long files you cannot scroll|
+|3. |Working with files|`less [file]`  |Used to type output a file, used for long files |`less abc.conf`| With pagination, also possible to search. For options [Read Here](https://github.com/Ravi-Upadhyay/linux-playground/wiki/The-Command-Line:-Working-with-Files)|
+|4. |Working with files|`head [file]`  |Used to show first few lines of the file|`head abc.conf`|By default outputs 10 lines to change that behavior use 'head -15 abc.conf'|
+|5. |Working with files|`tail [file]`  |Used to show last few lines of the file|`tail abc.conf`|By default outputs 10 lines to change that behavior use 'head -15 abc.conf'|
 
 ### Searching/Looking for information
 
