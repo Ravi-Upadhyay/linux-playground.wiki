@@ -9,8 +9,7 @@ ___
 ## Index
 
 - Structure of Command
-- Commands
-    - Sudo
+- Sudo
 - Virtual Terminal (VT)
 - Turning off Graphical Desktop
 - System Maintenance - Shutdown Command
@@ -33,9 +32,7 @@ command [--options][arguments]
 
 ___
 
-## Commands
-
-### Sudo
+## Sudo
 Sudo allows users to run programs using the security privileges of another user, generally root(superuser). In some systems we might need to set up and enable sudo.
 
 ___
