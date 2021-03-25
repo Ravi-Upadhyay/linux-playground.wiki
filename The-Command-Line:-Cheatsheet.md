@@ -27,6 +27,7 @@ ___
 |4.  |Accessing Directories|`echo $HOME`   |$HOME holds the home directory path| `echo $HOME`||
 |5.  |Exploring File System|`ls -[flags]`|show files and folders in current directory, have many flags| `ls-a`|`-a` flagwill also show the hidden ones|
 |6.  |Exploring File System|`tree -[flags]`|shows the tree structure of the file system| `tree -d`|`-d` view just the directories suppress listing file names|
+|6.  |Manipulating Directories|`mkdir -[flags] directory-name/path`|Creates directory at current path or path provided| `mkdir abc`, `mkdir abc/def`, `mkdir -p abc/def`|First will created directory 'abc', Second will created directory 'def' inside directory 'abc' if 'abc' exists otherwise give error. Using `-p` option will create 'abc' and then 'def' inside that even abc doesn't exist.|
 
 ### Working with files
 
