@@ -7,12 +7,17 @@ ___
 ## Index
 
 - Basic Utilities
-- Maintainance Related
+  - Working with file system/directories
+  - Working with files
+  - Searching/Looking for information
+  - General maintenance
 - System and Services
 
 ___
 
 ## Basic Utilities:
+
+### Working with file system/directories
 
 |#   |Command Family|Command |Description|Examples|Comments|
 |:---|:-------------|:-------|:----------|:-------|:-------|
@@ -22,23 +27,25 @@ ___
 |4.  |Accessing Directories|`echo $HOME`   |$HOME holds the home directory path| `echo $HOME`||
 |5.  |Exploring File System|`ls -[flags]`|show files and folders in current directory, have many flags| `ls-a`|`-a` flagwill also show the hidden ones|
 |6.  |Exploring File System|`tree -[flags]`|shows the tree structure of the file system| `tree -d`|`-d` view just the directories suppress listing file names|
-|7.  |              |`history`|shows the history of commands issued.|`history`||
-|8.  |              |`man <command>`  |Very extensive documentation of linux commands (Manual)|`man systemctl`|| 
-|9.  |Working with files|`cat [file]`  |Used to type output a file (or combine files)|`man abc.conf`||
-|10. |Working with files|`head [file]`  |Used to show first few lines of the file|`head abc.conf`||
-|11. |Working with files|`tail [file]`  |Used to show last few lines of the file|`tail abc.conf`||
-|12. |Locating Applications|`which [app_name]`  |Utility to locate programs|`which diff`|To know more [Read here](https://github.com/Ravi-Upadhyay/linux-playground/blob/master/LFS101x_Introduction_to_Linux/04_Linux_CommandLine.md)|
-|13. |Locating Applications|`whereis [app_name]`  |Looks for packages in broader range of system directories|`whereis diff`||
 
-___
+### Working with files
 
-## Maintainance Related:
+|1.  |Working with files|`cat [file]`  |Used to type output a file (or combine files)|`man abc.conf`||
+|2. |Working with files|`head [file]`  |Used to show first few lines of the file|`head abc.conf`||
+|3. |Working with files|`tail [file]`  |Used to show last few lines of the file|`tail abc.conf`||
 
-|#   |Command Family|Command |Description|Examples|Comments|
-|:---|:-------------|:-------|:----------|:-------|:-------|
-|1.  |shutdown      |`shutdown -h` |halt or power off the system| `sudo shutdown -h 10:00 "Shut down for the scheduled maintenance"`|When using multi-user system, notify all the users prior to shutdown|
-|2.  |shutdown      |`shutdown -r` |reboot the system| `sudo shutdown -r`|Should always use shutdown command for reboot [Read More](https://github.com/Ravi-Upadhyay/linux-playground/blob/master/LFS101x_Introduction_to_Linux/04_Linux_CommandLine.md)|
-|3.  |shutdown      |`shutdown -c` |cancel the pending shutdown when used with time| `sudo shutdown -c`||
+### Searching/Looking for information
+
+|1. |Locating Applications|`which [app_name]`  |Utility to locate programs|`which diff`|To know more [Read here](https://github.com/Ravi-Upadhyay/linux-playground/blob/master/LFS101x_Introduction_to_Linux/04_Linux_CommandLine.md)|
+|2. |Locating Applications|`whereis [app_name]`  |Looks for packages in broader range of system directories|`whereis diff`||
+
+### General maintenance
+
+|1.  |              |`history`|shows the history of commands issued.|`history`||
+|2.  |              |`man <command>`  |Very extensive documentation of linux commands (Manual)|`man systemctl`|| 
+|3.  |shutdown      |`shutdown -h` |halt or power off the system| `sudo shutdown -h 10:00 "Shut down for the scheduled maintenance"`|When using multi-user system, notify all the users prior to shutdown|
+|4.  |shutdown      |`shutdown -r` |reboot the system| `sudo shutdown -r`|Should always use shutdown command for reboot [Read More](https://github.com/Ravi-Upadhyay/linux-playground/blob/master/LFS101x_Introduction_to_Linux/04_Linux_CommandLine.md)|
+|5.  |shutdown      |`shutdown -c` |cancel the pending shutdown when used with time| `sudo shutdown -c`||
 ___
 
 ## System and Services:
