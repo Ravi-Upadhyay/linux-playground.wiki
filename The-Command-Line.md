@@ -18,6 +18,7 @@ ___
 - Links
   - Hard Link
   - Soft Link
+- Navigating the directory history
 
 ___
 
@@ -117,4 +118,10 @@ Notice file3 no longer appears to be a regular file, and it clearly points to fi
 Symbolic links take no extra space on the filesystem (unless their names are very long). They are extremely convenient, as they can easily be modified to point to different places. An easy way to create a shortcut from your home directory to long pathnames is to create a symbolic link.
 
 Unlike hard links, soft links can point to objects even on different filesystems, partitions, and/or disks and other media,  which may or may not be currently available or even exist. In the case where the link does not point to a currently available or existing object, you obtain a dangling link.
+___
+
+## Navigating the directory history:
+
+The `cd` command remembers where you were last, and lets you get back there with `cd -`. For remembering more than just the last directory visited, use `pushd` to change the directory instead of `cd`; this pushes your starting directory onto a list. Using `popd` will then send you back to those directories, walking in reverse order (the most recent directory will be the first one retrieved with popd). The list of directories is displayed with the `dirs` command.
+
 ___
