@@ -48,6 +48,8 @@ ___
 |:---|:-------------|:-------|:----------|:-------|:-------|
 |1. |Locating Applications|`which [app_name]`  |Utility to locate programs|`which diff`|To know more [Read here](https://github.com/Ravi-Upadhyay/linux-playground/blob/master/LFS101x_Introduction_to_Linux/04_Linux_CommandLine.md)|
 |2. |Locating Applications|`whereis [app_name]`  |Looks for packages in broader range of system directories|`whereis diff`||
+|3. |Locating Files       |`locate [file_name]`  |Looks for the file named | [More Info](https://github.com/Ravi-Upadhyay/linux-playground/wiki/The-Command-Line:-Working-with-Files)|
+|4. |Finding Files        |`find [root_path][-name][-type][file_name]` | Finds the file in directory and sub directories down to the path|[More Info](https://github.com/Ravi-Upadhyay/linux-playground/wiki/The-Command-Line:-Working-with-Files)
 
 ### General maintenance
 
