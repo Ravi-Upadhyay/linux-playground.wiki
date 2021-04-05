@@ -3,6 +3,10 @@
 - Viewing files
 - Standard file streams
 - I/O redirection
+- Searching the files
+  - Locate 
+  - Wild cards for search
+  - Find
 
 ___
 
@@ -64,5 +68,29 @@ bash permits an easier syntax for the above:
 ```bash
 $ do_something >& all-output-file
 ```
+
+___
+
+## Searching the files
+
+### Locate
+
+- The `locate` utility program performs a search taking advantage of a previously constructed database of files and directories on your system.
+- `locate` utilizes a database created by a related utility, `updatedb`. Most Linux systems run this automatically once a day. However, one can run manually also. 
+
+```bash
+$ locate zip | grep bin
+```
+
+### Wild card for search
+
+|Wild Card   |Description                                   |Example                                                                   |
+|:-----------|:---------------------------------------------|:-------------------------------------------------------------------------|
+|?           |Matches any single character                  |If you know the first two letters of a three-letter .out file `ls ba?.out`|
+|*           |Matches any string of characters              |If you want to search all files having .out extension `ls *.out`          |
+|[set]       |Matches any character in the set of characters|For example [adf] will match any occurrence of a, d, or f                 |
+|[!set]      |Matches any character not in the set of characters||
+
+### Find
 
 ___
