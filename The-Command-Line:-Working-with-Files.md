@@ -2,6 +2,7 @@
 
 - Viewing files
 - Standard file streams
+- I/O redirection
 
 ___
 
@@ -13,6 +14,8 @@ Used to view larger files because it is a paging program. It pauses at each scre
 
 ### 
 
+___
+
 ## Standard file streams
 
 When commands are executed, by default there are three standard file streams (or descriptors) always open for use: standard input (standard in or stdin), standard output (standard out or stdout) and standard error (or stderr).
@@ -22,6 +25,8 @@ When commands are executed, by default there are three standard file streams (or
 |stdin     |standard input     |0         |keyboard                        |
 |stdout    |standard output    |1         |terminal                        |
 |stderr    |standard error     |2         |log file                        |
+
+___
 
 ## I/O Redirection
 
@@ -59,3 +64,5 @@ bash permits an easier syntax for the above:
 ```bash
 $ do_something >& all-output-file
 ```
+
+___
