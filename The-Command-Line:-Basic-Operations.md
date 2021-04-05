@@ -18,6 +18,7 @@ ___
   - Hard Link
   - Soft Link
 - Navigating the directory history
+- Pipes
 
 ___
 
@@ -120,5 +121,17 @@ ___
 ## Navigating the directory history:
 
 The `cd` command remembers where you were last, and lets you get back there with `cd -`. For remembering more than just the last directory visited, use `pushd` to change the directory instead of `cd`; this pushes your starting directory onto a list. Using `popd` will then send you back to those directories, walking in reverse order (the most recent directory will be the first one retrieved with popd). The list of directories is displayed with the `dirs` command.
+
+___
+
+## Pipes:
+
+```bash
+command1 | command2 | command3
+```
+
+- Allows Linux to combine the actions of several commands into one. 
+- This is extraordinarily efficient because command2 and command3 do not have to wait for the previous pipeline commands to complete before they can begin hacking at the data in their input streams.
+- Furthermore, there is no need to save output in (temporary) files between the stages in the pipeline, which saves disk space and reduces reading and writing from disk.
 
 ___
