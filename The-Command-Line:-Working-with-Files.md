@@ -82,7 +82,7 @@ ___
 $ locate zip | grep bin
 ```
 
-### Wild card for search
+### Wild cards for search
 
 |Wild Card   |Description                                   |Example                                                                   |
 |:-----------|:---------------------------------------------|:-------------------------------------------------------------------------|
@@ -93,4 +93,20 @@ $ locate zip | grep bin
 
 ### Find
 
+- `find` is an extremely useful and often-used utility program in the daily life of a Linux system administrator. 
+- Commonly used options to shorten the list include `-name` (only list files with a certain pattern in their name).
+- `-iname` (also ignore the case of file names).
+- `-type` (which will restrict the results to files of a certain specified type, such as d for directory, l for symbolic link, or f for a regular file.
+- Another good use of find is being able to run commands on the files that match your search criteria. The `-exec` option is used for this purpose.
+
+```bash
+#Searching for files and directories named gcc
+$ find /usr -name gcc
+
+#Searching only for directories named gcc
+$ find /usr -type d -name gcc
+
+#To find and remove all files that end with .swp: 
+$ find -name "*.swp" -exec rm {} ’;’
+```
 ___
