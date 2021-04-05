@@ -98,6 +98,10 @@ $ locate zip | grep bin
 - `-iname` (also ignore the case of file names).
 - `-type` (which will restrict the results to files of a certain specified type, such as d for directory, l for symbolic link, or f for a regular file.
 - Another good use of find is being able to run commands on the files that match your search criteria. The `-exec` option is used for this purpose.
+- One can also use the -ok option, which behaves the same as -exec, except that find will prompt you for permission before executing the command.
+- Here, `-ctime` is when the inode metadata (i.e. file ownership, permissions, etc.) last changed; it is often, but not necessarily, when the file was first created. 
+- You can also search for accessed/last read `-atime` or modified/last written `-mtime` times. 
+- The number is the number of days and can be expressed as either a number (n) that means exactly that value, +n, which means greater than that number, or -n, which means less than that number. There are similar options for times in minutes (as in -cmin, -amin, and -mmin).
 
 ```bash
 #Searching for files and directories named gcc
@@ -108,5 +112,6 @@ $ find /usr -type d -name gcc
 
 #To find and remove all files that end with .swp: 
 $ find -name "*.swp" -exec rm {} ’;’
+
 ```
 ___
