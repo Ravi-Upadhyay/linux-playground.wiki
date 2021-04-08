@@ -19,6 +19,7 @@ ___
   - Soft Link
 - Navigating the directory history
 - Pipes
+- Installing Software
 
 ___
 
@@ -133,5 +134,12 @@ command1 | command2 | command3
 - Allows Linux to combine the actions of several commands into one. 
 - This is extraordinarily efficient because command2 and command3 do not have to wait for the previous pipeline commands to complete before they can begin hacking at the data in their input streams.
 - Furthermore, there is no need to save output in (temporary) files between the stages in the pipeline, which saves disk space and reduces reading and writing from disk.
+
+___
+
+## Installing Software
+
+- The core parts of a Linux distribution and most of its add-on software are installed via the **Package Management System**. 
+- There are two broad families of package managers: those based on Debian and those which use RPM as their low-level package manager. 
 
 ___
