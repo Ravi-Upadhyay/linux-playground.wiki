@@ -56,7 +56,7 @@ ___
 
 |#   |Command Family|Command |Description|Examples|Comments|
 |:---|:-------------|:-------|:----------|:-------|:-------|
-|1.  |package management - debian |`dpkg --list`|List all the packages which are installed|`dpkg --list | less`|Tip: It will be good idea to use in combination with `less` |
+|1.  |package management - debian |`dpkg --list`|List all the packages which are installed|`dpkg --list \| less`|Tip: It will be good idea to use in combination with `less` |
 
 ### General maintenance
 
