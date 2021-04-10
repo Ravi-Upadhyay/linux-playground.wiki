@@ -1,5 +1,7 @@
 ## Index
   - Package Managers
+  - Command Line
+    - Low level tools
 
 ___
 
@@ -31,3 +33,41 @@ ___
 - Zypper also allows you to manage repositories from the command line. 
 
 ___
+
+## Command Line
+
+### Low level tools
+
+```bash
+# FOR DEBIAN BASED SYSTEMS
+# List all the packages, with less
+dpkg --list | less
+
+# List a particular package
+dpkg --list | grep python
+
+# See what contain in the particular package
+# Here we are using a package name - bzip2
+dpkg --listfiles bzip2 | less
+
+# Remove the package
+dpkg --remove bzip2
+
+# FOR RPM BASED SYSTEMS
+# List a particular package
+rpm -qa | grep bzip2
+
+# Get more information about the particular package
+rpm -qil bzip2 | less 
+
+# Removing the package
+# --test has been used for extra precaution like it will just run the command to see if we can do it but actually will not do anything.
+rpm -e --test bzip2
+
+# More information about the source of any package
+rpm -q --whatprovides bzip2
+
+# More information about the dependencies
+rpm -q --whatrequires bzip2
+
+````
