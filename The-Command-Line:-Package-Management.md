@@ -2,6 +2,7 @@
   - Package Managers
   - Command Line
     - Low level tools
+    - High level tools
 
 ___
 
@@ -73,5 +74,32 @@ rpm -q --whatprovides bzip2
 
 # More information about the dependencies
 rpm -q --whatrequires bzip2
-
 ````
+
+### High level tools
+#### For Debian based systems
+```bash
+# Search for packages, installed and available for install
+sudo apt-cache search wget2
+
+# Install a package
+sudo apt-get install wget2
+
+# Uninstall/Remove a package
+sudo apt-get remove wget2
+
+
+```
+
+#### For RPM based systems
+```bash
+# High level tool, list all the packages, the installed one and available to install
+sudo yum list "*bzip2*"
+
+# Get info about the packages, even which are not installed
+sudo yum ingo lbzip2
+
+# Install packages using yum
+sudo yum install bzip2
+
+```
