@@ -37,6 +37,7 @@ ___
 ## Command Line
 
 ### Low level tools
+#### For Debian Based Systems
 
 ```bash
 # FOR DEBIAN BASED SYSTEMS
@@ -52,7 +53,10 @@ dpkg --listfiles bzip2 | less
 
 # Remove the package
 dpkg --remove bzip2
+```
 
+#### For RPM Based Systems
+```bash
 # FOR RPM BASED SYSTEMS
 # List a particular package
 rpm -qa | grep bzip2
