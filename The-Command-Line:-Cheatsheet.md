@@ -10,6 +10,7 @@ ___
   - Working with file system/directories
   - Working with files
   - Searching/Looking for information
+  - Package Management
   - General maintenance
 - System and Services
 
@@ -50,6 +51,12 @@ ___
 |2. |Locating Applications|`whereis [app_name]`  |Looks for packages in broader range of system directories|`whereis diff`||
 |3. |Locating Files       |`locate [file_name]`  |Looks for the file named | [More Info](https://github.com/Ravi-Upadhyay/linux-playground/wiki/The-Command-Line:-Working-with-Files)|
 |4. |Finding Files        |`find [root_path][-name][-type][file_name]` | Finds the file in directory and sub directories down to the path|[More Info](https://github.com/Ravi-Upadhyay/linux-playground/wiki/The-Command-Line:-Working-with-Files)
+
+### Package Management
+
+|#   |Command Family|Command |Description|Examples|Comments|
+|:---|:-------------|:-------|:----------|:-------|:-------|
+|1.  |package management - debian |`dpkg --list`|List all the packages which are installed|`dpkg --list | less`|Tip: It will be good idea to use in combination with `less` |
 
 ### General maintenance
 
