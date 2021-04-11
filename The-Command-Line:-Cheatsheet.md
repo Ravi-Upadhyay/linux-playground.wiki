@@ -49,14 +49,19 @@ ___
 |:---|:-------------|:-------|:----------|:-------|:-------|
 |1. |Locating Applications|`which [app_name]`  |Utility to locate programs|`which diff`|To know more [Read here](https://github.com/Ravi-Upadhyay/linux-playground/blob/master/LFS101x_Introduction_to_Linux/04_Linux_CommandLine.md)|
 |2. |Locating Applications|`whereis [app_name]`  |Looks for packages in broader range of system directories|`whereis diff`||
-|3. |Locating Files       |`locate [file_name]`  |Looks for the file named | [More Info](https://github.com/Ravi-Upadhyay/linux-playground/wiki/The-Command-Line:-Working-with-Files)|
-|4. |Finding Files        |`find [root_path][-name][-type][file_name]` | Finds the file in directory and sub directories down to the path|[More Info](https://github.com/Ravi-Upadhyay/linux-playground/wiki/The-Command-Line:-Working-with-Files)
+|3. |Locating Files       |`locate [file_name]`  |Looks for the file named || [More Info](https://github.com/Ravi-Upadhyay/linux-playground/wiki/The-Command-Line:-Working-with-Files)|
+|4. |Finding Files        |`find [root_path][-name][-type][file_name]` | Finds the file in directory and sub directories down to the path||[More Info](https://github.com/Ravi-Upadhyay/linux-playground/wiki/The-Command-Line:-Working-with-Files)
 
 ### Package Management
 
 |#   |Command Family|Command |Description|Examples|Comments|
 |:---|:-------------|:-------|:----------|:-------|:-------|
 |1.  |package management - debian |`dpkg --list`|List all the packages which are installed|`dpkg --list \| less`|Tip: It will be good idea to use in combination with `less` |
+|2.  |package management - debian |`dpkg --listfiles [package-name]`|List all the files related to mentioned package|`dpkg --listfiles bzip2 \| less`|`bzip2` is an example of a package|
+|3.  |package management - debian |`dpkg --remove [package-name]`|Remove the mentioned package|`dpkg --remove bzip2`|`bzip2` is an example of a package|
+|4.  |package management - debian |`sudo apt-cache search [package-name]`|Search for the mentioned package in repositories|`sudo apt-cache search wget2`|`wget` is an example of a package, used to download websites|
+|5.  |package management - debian |`sudo apt-get install [package-name]`|Install the mentioned package|`sudo apt-get install wget2`|Will also install the dependencies, if any|
+|6.  |package management - debian |`sudo apt-get remove [package-name]`|Remove the mentioned package|`sudo apt-get remove wget2`|Will also remove the dependencies, if any|
 
 ### General maintenance
 
