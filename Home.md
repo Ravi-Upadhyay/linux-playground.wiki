@@ -10,6 +10,7 @@ ___
 - Booting Process
 - File System
 - The Command Line
+- Trusted Documentation
 - External Links
 
 ___
@@ -83,6 +84,13 @@ ___
 For a detailed understanding of the command line read this: [Linux Command Line](https://github.com/Ravi-Upadhyay/linux-playground/wiki/The-Command-Line)
 
 For the commonly used commands see [My cheatsheet](https://github.com/Ravi-Upadhyay/linux-playground/wiki/My-Cheat-sheet)
+
+___
+
+## Trusted Documentation
+
+1. [Gentoo Handbook](https://www.gentoo.org/support/documentation/)
+2. [Ubuntu Documentation](https://help.ubuntu.com/community/CommunityHelpWiki)
 
 ___
 
