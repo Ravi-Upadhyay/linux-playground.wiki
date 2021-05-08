@@ -8,6 +8,8 @@
 - Process Types
 - Process Scheduling and States
   - Process and Thread IDs
+  - User and Group IDs
+  - Priorities
 - Useful Commands
 
 ___
@@ -50,6 +52,15 @@ ___
 | Effective Group ID (EGID)	| The access rights of the group are determined by the Effective Group ID (EGID). |
 
 Most of the time we ignore these details and just talk about the User ID (UID) and Group ID (GID).
+
+### Priorities
+
+- **Nice Value** or **Niceness** can be used to set the priority for a process. 
+- The lower the nice value, the higher the priority.
+- In Linux, a nice value of -20 represents the highest priority and +19 represents the lowest. 
+- You can also assign a so-called **real-time priority** to time-sensitive tasks, such as controlling machines through a computer or collecting incoming data
+- **Hard real-time** which is conceptually different, and has more to do with making sure a job gets completed within a very well-defined time window.
+
 ___
 
 ## Useful Commands
