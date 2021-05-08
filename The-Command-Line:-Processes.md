@@ -39,9 +39,32 @@ ___
 | Parent Process ID (PPID) | Process (Parent) that started this process. If the parent dies, the PPID will refer to an adoptive parent; on recent kernels, this is kthreadd which has PPID=2. |
 | Thread ID (TID)	| Thread ID number. This is the same as the PID for single-threaded processes. For a multi-threaded process, each thread shares the same PID, but has a unique TID. |
 
+
+### User and Group IDs
+
+### Process and Thread IDs
+
+|   ID Type	        | Description                                                                                          |
+|:----------------------|:-----------------------------------------------------------------------------------------------------|
+| Real User ID (RUID)	| The operating system identifies the user who starts the process |
+| Effective User ID (EUID) | The user who determines the access rights for the users is identified by the Effective UID (EUID) |
+| Real Group ID (RGID)	| Users can be categorized into various groups. Each group is identified by the Real Group ID (RGID) |
+| Effective Group ID (EGID)	| The access rights of the group are determined by the Effective Group ID (EGID). |
+
+Most of the time we ignore these details and just talk about the User ID (UID) and Group ID (GID).
 ___
 
 ## Useful Commands
+
+```bash
+# To list down the processes, i.e. also PID
+ps
+
+# Kill the processes
+kill -SIGKILL <pid>
+kill -9 <pid>
+
+```
 
 ___
 
