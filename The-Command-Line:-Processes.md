@@ -5,7 +5,8 @@
 
 ## Index
 
-- 
+- Process Types
+- Process Scheduling and States
 
 ___
 
@@ -21,4 +22,9 @@ ___
 
 ___
 
-##
+## Process Scheduling and States
+
+- **Scheduler** constantly shifts processes on and off the CPU, sharing time according to relative priority.
+- **Running-state** either currently executing instructions on a CPU, or is waiting to be granted a share of time (a time slice) so it can execute.
+- **Sleep-state** when they are waiting for something to happen before they can resume, perhaps for the user to type something.
+- **Zombie-state** less frequent, especially when a process is terminating. It is not really alive, but still shows up in the system's list of processes.
