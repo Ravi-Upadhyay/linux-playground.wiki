@@ -7,6 +7,8 @@
 
 - Process Types
 - Process Scheduling and States
+  - Process and Thread IDs
+- Useful Commands
 
 ___
 
@@ -28,3 +30,19 @@ ___
 - **Running-state** either currently executing instructions on a CPU, or is waiting to be granted a share of time (a time slice) so it can execute.
 - **Sleep-state** when they are waiting for something to happen before they can resume, perhaps for the user to type something.
 - **Zombie-state** less frequent, especially when a process is terminating. It is not really alive, but still shows up in the system's list of processes.
+
+### Process and Thread IDs
+
+|   ID Type	        | Description                                                                                          |
+|:----------------------|:-----------------------------------------------------------------------------------------------------|
+| Process ID (PID)	|Unique Process ID number |
+| Parent Process ID (PPID) | Process (Parent) that started this process. If the parent dies, the PPID will refer to an adoptive parent; on recent kernels, this is kthreadd which has PPID=2. |
+| Thread ID (TID)	| Thread ID number. This is the same as the PID for single-threaded processes. For a multi-threaded process, each thread shares the same PID, but has a unique TID. |
+
+___
+
+## Useful Commands
+
+___
+
+
