@@ -89,8 +89,9 @@ ___
 
 ## Trusted Documentation
 
-1. [Gentoo Handbook](https://www.gentoo.org/support/documentation/)
-2. [Ubuntu Documentation](https://help.ubuntu.com/community/CommunityHelpWiki)
+1. [Linux Man Pages Online](https://man7.org/linux/man-pages/)
+2. [Gentoo Handbook](https://www.gentoo.org/support/documentation/)
+3. [Ubuntu Documentation](https://help.ubuntu.com/community/CommunityHelpWiki)
 
 ___
 
