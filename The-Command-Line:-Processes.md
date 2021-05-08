@@ -42,8 +42,6 @@ ___
 
 ### User and Group IDs
 
-### Process and Thread IDs
-
 |   ID Type	        | Description                                                                                          |
 |:----------------------|:-----------------------------------------------------------------------------------------------------|
 | Real User ID (RUID)	| The operating system identifies the user who starts the process |
