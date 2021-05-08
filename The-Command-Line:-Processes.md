@@ -11,6 +11,8 @@
   - User and Group IDs
   - Priorities
 - Useful Commands
+  - Kill the process
+  - Set the priorities
 
 ___
 
@@ -65,6 +67,8 @@ ___
 
 ## Useful Commands
 
+### Kill the process
+
 ```bash
 # To list down the processes, i.e. also PID
 ps
@@ -75,6 +79,18 @@ kill -9 <pid>
 
 ```
 
+### Set the priorities
+
+```bash
+# List all the process, with details i.e. Nice Values
+ps lf
+
+# Changing the priority (remember priorities -20 to +19)
+renice +5 <pid>
+
+
+
+```
 ___
 
 
