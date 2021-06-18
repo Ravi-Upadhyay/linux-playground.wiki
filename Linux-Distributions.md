@@ -4,6 +4,8 @@
 2. SUSE family system (including openSUSE)
 3. Debian family system (including Ubuntu and Linux mint)
 
+![Linux_Distribution](https://github.com/Ravi-Upadhyay/linux-playground/blob/master/LFS101x_Introduction_to_Linux/Assets/Linux_Distribution.png)
+
 ### RHCE
 
 #### Some of the key facts about the Red Hat distribution family are:
