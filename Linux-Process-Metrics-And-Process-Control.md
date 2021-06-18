@@ -14,7 +14,7 @@ ___
 
 **Note:** Linux differs from other UNIX-like operating systems in that it includes the sleeping processes. Furthermore, it only includes so-called uninterruptible sleepers, those which cannot be awakened easily.
 
-The load average can be viewed by running `w`, `top` or `uptime`. We will explain the numbers on the next page.
+The load average can be viewed by running `w`, `top` or `uptime`.
 
 ___
 
