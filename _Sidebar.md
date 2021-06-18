@@ -1,5 +1,5 @@
 - [Home]()
-- [Linux Distributions()
+- [Linux Distributions]()
 - [Linux Boot Process]()
 - [Linux Filesystem]()
 - [Linux Commandline]()
