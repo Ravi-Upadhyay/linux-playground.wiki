@@ -1,4 +1,4 @@
-![Linux Boot Process](./Assets/Linux_Boot_Process.jpg)
+![Linux Boot Process](https://github.com/Ravi-Upadhyay/linux-playground/blob/master/LFS101x_Introduction_to_Linux/Assets/Linux_Boot_Process.jpg)
 
 1. __BIOS/POST__ Basic Input/Output System or Power On Self Test initializes the hardware, including the screen and keyboard, and tests the main memory. 
 2. __Boot Loader__ The boot loader is usually stored on one of the hard disks in the system, either in the boot sector (for traditional _BIOS/MBR_ systems) or the EFI partition (for more recent (Unified) Extensible Firmware Interface or _EFI/UEFI_ systems). 
@@ -9,7 +9,7 @@
 3. __Initial RAM disk - initramfs image__ The initramfs filesystem image contains programs and binary files that perform all actions needed to mount the proper root filesystem.
     - The mount program instructs the operating system that a filesystem is ready for use, and associates with __the mount point__. If this is successful, the initramfs is cleared from RAM and the init program on the root filesystem (`/sbin/init`) is executed.
 
-![The Initial RAM disk](./Assets/Linux_Initial_RAM_disk.jpg)
+![The Initial RAM disk](https://github.com/Ravi-Upadhyay/linux-playground/blob/master/LFS101x_Introduction_to_Linux/Assets/Linux_Initial_RAM_disk.jpg)
 
 4. __The Linux Kernel__ The boot loader loads both the kernel and an initial RAM–based file system (initramfs) into memory, so it can be used directly by the kernel. 
 
@@ -19,7 +19,7 @@
     - Besides starting the system, init is responsible for keeping the system running and for shutting it down cleanly. 
     - One of its responsibilities is to act when necessary as a manager for all non-kernel processes.
 
-![The Initial RAM disk](./Assets/Linux_The_Kernel.jpg)
+![The Initial RAM disk](https://github.com/Ravi-Upadhyay/linux-playground/blob/master/LFS101x_Introduction_to_Linux/Assets/Linux_The_Kernel.jpg)
 
 5. __Startup Alternative__ _SysVinit_ viewed things as a serial process, divided into a series of sequential stages. Each stage required completion before the next could proceed. Thus, startup did not easily take advantage of the parallel processing that could be done on multiple processors or cores.
 
