@@ -13,6 +13,8 @@ ___
   - Package Management
   - General maintenance
 - System and Services
+  - General system commands
+  - Working with processes
 
 ___
 
