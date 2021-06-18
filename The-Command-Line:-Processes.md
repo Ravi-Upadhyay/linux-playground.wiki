@@ -16,6 +16,8 @@
 
 ___
 
+![Process_Types](https://github.com/Ravi-Upadhyay/linux-playground/blob/master/LFS101x_Introduction_to_Linux/Assets/Linux_Process_Types.png)
+
 ## Process Types
 
 |Process Type          |	Description	                                                  |  Example               |
