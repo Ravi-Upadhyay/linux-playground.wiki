@@ -9,6 +9,7 @@ ___
 - Important Terminologies
 - Booting Process
 - File System
+- Processes
 - The Command Line
 - Trusted Documentation
 - External Links
@@ -76,6 +77,14 @@ Different types of filesystems supported by Linux:
 - Special purpose filesystems: procfs, sysfs, tmpfs, squashfs, debugfs, etc.
 
 For the detailed understanding read this: [Linux Filesystem](https://github.com/Ravi-Upadhyay/linux-playground/blob/master/LFS101x_Introduction_to_Linux/03_Linux_Filesystem.md)
+
+___
+
+## Processes
+
+A process is simply an instance of one or more related tasks (threads) executing on your computer. It is not the same as a program or a command. A single command may actually start several processes simultaneously. Some processes are independent of each other and others are related. A failure of one process may or may not affect the others running on the system
+
+For the detailed understanding read this: [Linux Filesystem](https://github.com/Ravi-Upadhyay/linux-playground/blob/master/LFS101x_Introduction_to_Linux/04_Linux_Processes.md)
 
 ___
 
