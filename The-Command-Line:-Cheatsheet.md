@@ -75,7 +75,7 @@ ___
 |1.  |              |`history`|shows the history of commands issued.|`history`||
 |2.  |              |`man <command>`  |Very extensive documentation of linux commands (Manual)|`man systemctl`|| 
 |3.  |shutdown      |`shutdown -h` |halt or power off the system| `sudo shutdown -h 10:00 "Shut down for the scheduled maintenance"`|When using multi-user system, notify all the users prior to shutdown|
-|4.  |shutdown      |`shutdown -r` |reboot the system| `sudo shutdown -r`|Should always use shutdown command for reboot [Read More](https://github.com/Ravi-Upadhyay/linux-playground/blob/master/LFS101x_Introduction_to_Linux/04_Linux_CommandLine.md)|
+|4.  |shutdown      |`shutdown -r` |reboot the system| `sudo shutdown -r`|Should always use shutdown command for reboot [Read More](https://github.com/Ravi-Upadhyay/linux-playground/wiki/Linux-Command-Line#system-maintain-shutdown)|
 |5.  |shutdown      |`shutdown -c` |cancel the pending shutdown when used with time| `sudo shutdown -c`||
 ___
 
