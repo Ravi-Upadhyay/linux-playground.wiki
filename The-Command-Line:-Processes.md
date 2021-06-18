@@ -57,6 +57,8 @@ ___
 
 Most of the time we ignore these details and just talk about the User ID (UID) and Group ID (GID).
 
+![Representation Of Process](https://github.com/Ravi-Upadhyay/linux-playground/blob/master/LFS101x_Introduction_to_Linux/Assets/Linux_Representation_Of_Process.png)
+
 ### Priorities
 
 - **Nice Value** or **Niceness** can be used to set the priority for a process. 
