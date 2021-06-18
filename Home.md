@@ -5,12 +5,7 @@ ___
 ## Index
 
 - What is Linux
-- Families of Distributions
 - Important Terminologies
-- Booting Process
-- File System
-- Processes
-- The Command Line
 - Trusted Documentation
 - External Links
 
@@ -29,18 +24,6 @@ ___
 
 ___
 
-## Families of Distributions
-
-1. Red hat family system (including CentOS and Fedora)
-2. SUSE family system (including openSUSE)
-3. Debian family system (including Ubuntu and Linux mint)
-
-For the complete details about the different distributions: [Linux Distributions in Detail](https://github.com/Ravi-Upadhyay/linux-playground/blob/master/LFS101x_Introduction_to_Linux/01_Linux_Distributions.md)
-
-![Linux_Distribution](https://github.com/Ravi-Upadhyay/linux-playground/blob/master/LFS101x_Introduction_to_Linux/Assets/Linux_Distribution.png)
-
-___
-
 ## Important Terminologies
 
 1. __Kernel:__ The kernel is considered the brain of the Linux operating system. It controls the hardware and makes the hardware interact with the applications.
@@ -52,47 +35,6 @@ ___
 7. __Desktop environment:__ The desktop environment is a graphical user interface on top of the operating system. GNOME, KDE, Xfce and Fluxbox are some examples of the desktop environment.
 8. __Command line:__ The command line is an interface for typing commands on top of the operating system.
 8. __Shell:__ The Shell is the command line interpreter that interprets the command line input and instructs the operating system to perform any necessary tasks and commands. For example, `bash`, `tcsh` and `zsh`.
-
-___
-
-## Booting Process
-
-![Linux_Boot_Process](https://github.com/Ravi-Upadhyay/linux-playground/blob/master/LFS101x_Introduction_to_Linux/Assets/Linux_Boot_Process.jpg)
-
-For the detailed understanding read this: [Linux Boot Process](https://github.com/Ravi-Upadhyay/linux-playground/blob/master/LFS101x_Introduction_to_Linux/02_Linux_Boot_Process.md)
-
-- After booting process, Kernel initiates the `init` process `/sbin/init`. This then become initial process and that starts another process to get the system running. 
-- `systemd` Systems with `systemd` start up faster than those with earlier `init` methods. This is largely because it replaces a serialized set of steps with aggressive parallelization techniques, which permits multiple services to be initiated simultaneously.
-- `/sbin/init` now just points `/lib/sysetmd/systemd`.
-
-___
-
-## File System
-
-Different types of filesystems supported by Linux:
-
-- Conventional disk filesystems: ext2, ext3, ext4, XFS, Btrfs, JFS, NTFS, etc.
-- Flash storage filesystems: ubifs, JFFS2, YAFFS, etc.
-- Database filesystems
-- Special purpose filesystems: procfs, sysfs, tmpfs, squashfs, debugfs, etc.
-
-For the detailed understanding read this: [Linux Filesystem](https://github.com/Ravi-Upadhyay/linux-playground/blob/master/LFS101x_Introduction_to_Linux/03_Linux_Filesystem.md)
-
-___
-
-## Processes
-
-A process is simply an instance of one or more related tasks (threads) executing on your computer. It is not the same as a program or a command. A single command may actually start several processes simultaneously. Some processes are independent of each other and others are related. A failure of one process may or may not affect the others running on the system
-
-For the detailed understanding read this: [Linux Processes](https://github.com/Ravi-Upadhyay/linux-playground/blob/master/LFS101x_Introduction_to_Linux/04_Linux_Processes.md)
-
-___
-
-## The Command Line
-
-For a detailed understanding of the command line read this: [Linux Command Line](https://github.com/Ravi-Upadhyay/linux-playground/blob/master/LFS101x_Introduction_to_Linux/04_Linux_CommandLine.md)
-
-For the commonly used commands see [My cheatsheet](https://github.com/Ravi-Upadhyay/linux-playground/wiki/My-Cheat-sheet)
 
 ___
 
