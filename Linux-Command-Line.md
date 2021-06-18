@@ -8,7 +8,7 @@ ___
 
 ## Index
 
-- Structure of Command
+- [Structure of Command](#structure-of-command)
 - Sudo
 - Virtual Terminal (VT)
 - Turning off Graphical Desktop
@@ -23,7 +23,7 @@ ___
 
 ___
 
-## Structure of Command
+## Structure of Command<a name="structure-of-command"></a>
 
 Every command has three parts- (1) Command (2) Options (3) Arguments
 
