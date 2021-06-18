@@ -57,8 +57,6 @@ ___
 
 Most of the time we ignore these details and just talk about the User ID (UID) and Group ID (GID).
 
-![Representation Of Process](https://github.com/Ravi-Upadhyay/linux-playground/blob/master/LFS101x_Introduction_to_Linux/Assets/Linux_Representation_Of_Process.png)
-
 ### Priorities
 
 - **Nice Value** or **Niceness** can be used to set the priority for a process. 
@@ -66,6 +64,8 @@ Most of the time we ignore these details and just talk about the User ID (UID) a
 - In Linux, a nice value of -20 represents the highest priority and +19 represents the lowest. 
 - You can also assign a so-called **real-time priority** to time-sensitive tasks, such as controlling machines through a computer or collecting incoming data
 - **Hard real-time** which is conceptually different, and has more to do with making sure a job gets completed within a very well-defined time window.
+
+![Representation Of Process](https://github.com/Ravi-Upadhyay/linux-playground/blob/master/LFS101x_Introduction_to_Linux/Assets/Linux_Representation_Of_Process.png)
 
 ___
 
