@@ -92,6 +92,6 @@ ___
 
 |#   |Command Family|Command |Description|Examples|Comments|
 |:---|:-------------|:-------|:----------|:-------|:-------|
-|1.  |List Processes |<code>ps</code>|List down all the processes running on the system|`ps`|In most cases `.service` can be omitted.|
-|2.  |Kill Process|<code>sudo systemctl enable&#124;disable \<service\></code>| Enabling or disabling a system service from starting up at system boot | `sudo systemctl enable nfs.service`|In most cases `.service` can be omitted.|
-|3.  |Kill Process|<code>sudo systemctl enable&#124;disable \<service\></code>| Enabling or disabling a system service from starting up at system boot | `sudo systemctl enable nfs.service`|In most cases `.service` can be omitted.|
+|1.  |List Processes |<code>ps</code>|List down all the processes running on the system|`ps`|Using `ps lf` will also display niceness.|
+|2.  |Kill Process|`kill -SIGKILL <pid>` OR `kill -9 <pid>`| Kill the process whose process id is mentioned | `kill -SIGKILL 3408`.| |
+|3.  |Modify Priority|`renice <change> <pid>`| Update the priority of the process id | `renice +5 3408`| `ps lf` lists all the process with the niceness. Valid nice values `-20 to +19`. Lower the nice value, higher the priority|
