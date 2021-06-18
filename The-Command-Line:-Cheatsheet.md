@@ -1,6 +1,6 @@
 ## Learn more about Linux Commandline
 
-> To read more about Linux Commandline read here: [Linux Command Line](https://github.com/Ravi-Upadhyay/linux-playground/blob/master/LFS101x_Introduction_to_Linux/04_Linux_CommandLine.md)
+> To read more about Linux Commandline read here: [Linux Command Line](https://github.com/Ravi-Upadhyay/linux-playground/wiki/Linux-Command-Line)
 
 ___
 
