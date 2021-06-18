@@ -5,11 +5,11 @@ Different types of filesystems supported by Linux:
 - Database filesystems
 - Special purpose filesystems: procfs, sysfs, tmpfs, squashfs, debugfs, etc.
 
-![Windows VS Linux Filesystem](./Assets/Linux_FileSystem_VS_Windows.png)
+![Windows VS Linux Filesystem](https://github.com/Ravi-Upadhyay/linux-playground/blob/master/LFS101x_Introduction_to_Linux/Assets/Linux_FileSystem_VS_Windows.png)
 
 ## Filesystem Hierarchy Standard
 
 - You can look this document for more details[Linux Filesystem](./Documents/Linux_File_System_fhs_3-0.pdf)
 - Linux systems store their important files according to a standard layout called the Filesystem Hierarchy Standard (FHS), which has long been maintained by the Linux Foundation.
 
-![File System Hierarchy Standard](./Assets/Linux_FileSystem_Hierarchy_Standard.jpg)
+![File System Hierarchy Standard](https://github.com/Ravi-Upadhyay/linux-playground/blob/master/LFS101x_Introduction_to_Linux/Assets/Linux_FileSystem_Hierarchy_Standard.jpg)
