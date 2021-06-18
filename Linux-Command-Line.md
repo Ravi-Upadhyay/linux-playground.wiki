@@ -9,17 +9,17 @@ ___
 ## Index
 
 - [Structure of Command](#structure-of-command)
-- Sudo
-- Virtual Terminal (VT)
-- Turning off Graphical Desktop
-- System Maintenance - Shutdown Command
-- Locating Applications
-- Links
+- [Sudo](#sudo)
+- [Virtual Terminal (VT)](#virtual-terminal)
+- [Turning off Graphical Desktop](#turning-desktop-off)
+- [System Maintenance - Shutdown Command](#system-maintain-shutdown)
+- [Locating Applications](#locating-applications)
+- [Links](#links)
   - Hard Link
   - Soft Link
-- Navigating the directory history
-- Pipes
-- Installing Software
+- [Navigating the directory history](#navigating-directory-history)
+- [Pipes](#pipes)
+- [Installing Software](#insatalling-software)
 
 ___
 
@@ -34,12 +34,12 @@ command [--options][arguments]
 
 ___
 
-## Sudo
+## Sudo<a name="sudo"></a>
 Sudo allows users to run programs using the security privileges of another user, generally root(superuser). In some systems we might need to set up and enable sudo.
 
 ___
 
-## Virtual Terminal (VT)
+## Virtual Terminal (VT)<a name="virtual-terminal"></a>
 
 Virtual Terminals (VT) are console sessions that use the entire display and keyboard outside of a graphical environment. Such terminals are considered "virtual" because, although there can be multiple active terminals, only one terminal remains visible at a time.
 
@@ -47,7 +47,7 @@ One virtual terminal (usually number one or seven) is reserved for the graphical
 
 ___
 
-## Turning off the Graphical Desktop
+## Turning off the Graphical Desktop<a name="turning-desktop-off"></a>
 
 Display manager runs as a service. GDM - GENOME Display Manager
 
@@ -63,7 +63,7 @@ To start the service:
 
 ___
 
-## System Maintenance - Shutdown Command
+## System Maintenance - Shutdown Command<a name="system-maintain-shutdown"></a>
 
 - The preferred method to shut down or reboot the system is to use the shutdown command.
 - The halt and poweroff commands issue `shutdown -h` to halt the system; reboot issues `shutdown -r`.
@@ -71,7 +71,7 @@ ___
 
 ___
 
-## Locating Applications
+## Locating Applications<a name="locating-applications"></a>
 
 - In general, executable programs and scripts should live in the /bin, /usr/bin, /sbin, /usr/sbin directories, or somewhere under /opt
 - They can also appear in /usr/local/bin and /usr/local/sbin, or in a directory in a user's account space, such as /home/student/bin.
@@ -79,7 +79,7 @@ ___
 
 ___
 
-## Links
+## Links<a name="links"></a>
 
 The `ln` utility is used to create hard links and (with the `-s` option) soft links, also known as symbolic links or symlinks. These two kinds of links are very useful in UNIX-based operating systems.
 
@@ -119,13 +119,13 @@ Symbolic links take no extra space on the filesystem (unless their names are ver
 Unlike hard links, soft links can point to objects even on different filesystems, partitions, and/or disks and other media,  which may or may not be currently available or even exist. In the case where the link does not point to a currently available or existing object, you obtain a dangling link.
 ___
 
-## Navigating the directory history:
+## Navigating the directory history:<a name="navigating-directory-history"></a>
 
 The `cd` command remembers where you were last, and lets you get back there with `cd -`. For remembering more than just the last directory visited, use `pushd` to change the directory instead of `cd`; this pushes your starting directory onto a list. Using `popd` will then send you back to those directories, walking in reverse order (the most recent directory will be the first one retrieved with popd). The list of directories is displayed with the `dirs` command.
 
 ___
 
-## Pipes:
+## Pipes:<a name="pipes"></a>
 
 ```bash
 command1 | command2 | command3
@@ -137,7 +137,7 @@ command1 | command2 | command3
 
 ___
 
-## Installing Software
+## Installing Software<a name="insatalling-software"></a>
 
 - The core parts of a Linux distribution and most of its add-on software are installed via the **Package Management System**. 
 - There are two broad families of package managers: those based on Debian and those which use RPM as their low-level package manager. 
