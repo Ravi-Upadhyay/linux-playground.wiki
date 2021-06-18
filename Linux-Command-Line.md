@@ -2,7 +2,7 @@
 
 > Graphical user interfaces make easy tasks easier, while command line interfaces make difficult tasks possible
 
-There is one cheatsheet on the [Linux Wiki](https://github.com/Ravi-Upadhyay/linux-playground/wiki/My-Cheat-sheet)
+There is one cheatsheet on the [Linux Cheatsheet](https://github.com/Ravi-Upadhyay/linux-playground/wiki/The-Command-Line:-Cheatsheet)
 
 ___
 
