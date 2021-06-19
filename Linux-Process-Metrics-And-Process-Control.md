@@ -46,4 +46,24 @@ ___
 - `jobs -l` adds the PID of the background jobs.
 - **Note:** The background jobs are connected to the terminal window, so, if you log off, the jobs utility will not show the ones started from that window.
 
+```bash
+# (1) Process that occupies the shell (foreground)
+sudo apt-get update
+# Enter Password for SUDO 
+# CTRL + Z - suspend the process
+bg
+# this will send the process to the background to execute
+
+# (2) Initiate the process in the background
+sudo apt-get update &
+
+# As this command needs a password, execution will be not complete
+# See all jobs in the background
+jobs -l
+
+# Move job again to foreground
+fg
+# You will be asked to enter the password for sudo
+
+```
 ___
