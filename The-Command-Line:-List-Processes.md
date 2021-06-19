@@ -2,7 +2,7 @@
 
 `ps` provides information about currently running processes keyed by PID. If you want a repetitive update of this status, you can use `top` or other common variants `atop` or `htop`.
 
-### Common Options of PS
+### Popular options of PS Command
 
 |#   |Command Family|Command |Description|Examples|Comments|
 |:---|:-------------|:-------|:----------|:-------|:-------|
