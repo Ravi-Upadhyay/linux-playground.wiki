@@ -47,9 +47,9 @@ ___
 - **Note:** The background jobs are connected to the terminal window, so, if you log off, the jobs utility will not show the ones started from that window.
 
 ```bash
-# (1) Process that occupies the shell (foreground)
+# (1) Initiate the process that occupies the shell (foreground)
 sudo apt-get update
-# Enter Password for SUDO 
+# Enter Password for sudo 
 # CTRL + Z - suspend the process
 bg
 # this will send the process to the background to execute
@@ -61,7 +61,7 @@ sudo apt-get update &
 # See all jobs in the background
 jobs -l
 
-# Move job again to foreground
+# Move job again to the foreground
 fg
 # You will be asked to enter the password for sudo
 
