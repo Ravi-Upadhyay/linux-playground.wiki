@@ -2,6 +2,7 @@
 
 - [Load Average](#load-average)
   - Interpreting Load Average
+- [Background & Foreground Processes](#bg-and-fg-process)
 
 ___
 
@@ -26,3 +27,23 @@ ___
 - (Yellow) 0.12: For the last 15 minutes utilization has been 12%.
 ___
 
+## Background & Foreground Processes<a name="bg-and-fg-process"></a>
+
+- Foreground jobs run directly from the shell, and when one foreground job is running, other jobs need to wait for shell access.
+- You can run the job in the background and free the shell for other tasks.
+- The background job will be executed at lower priority, which, in turn, will allow smooth execution of the interactive tasks.
+- You can put a job in the background by suffixing `&` to the command, for example: `updatedb &`.
+
+### Controlling the processes/jobs
+
+- `CTRL + Z` suspend a foreground job.
+- `CTRL + C` terminate a foreground job.
+- `bg` and `fg` to run the process in the background and foreground, respectively. 
+
+### Managing Jobs - Jobs Utility
+
+- `jobs` utility displays all the jobs running in the background. Shows - Job ID, State and Comaand name.
+- `jobs -l` adds the PID of the background jobs.
+- **Note:** The background jobs are connected to the terminal window, so, if you log off, the jobs utility will not show the ones started from that window.
+
+___
