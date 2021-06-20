@@ -12,3 +12,18 @@
 |4.  |List Processes|`ps -eLf`  |Displays one line of information for every thread (remember, a process can contain multiple threads).| `ps -eLf`||
 |5.  |List Processes|`ps aux`   |Displays all the processes from all the users, along attributes.| `ps aux`||
 |6.  |List Processes|`ps axo [column-names]`   |Displays process in specified structure.| `ps axo stat, priority, pid, pcpu, comm`||
+
+___
+
+## PSTREE Command<a name="pstree-command"></a>
+
+`pstree` displays the processes running on the system in the form of a tree diagram showing the relationship between a process and its parent process and any other processes that it created. Repeated entries of a process are not displayed, and threads are displayed in curly braces.
+
+___
+
+## TOP Command<a name="top-command"></a>
+
+Use top to get constant real-time updates (every two seconds by default), until you exit by typing q. top clearly highlights which processes are consuming the most CPU cycles and memory (using appropriate commands from within top).
+
+
+___
