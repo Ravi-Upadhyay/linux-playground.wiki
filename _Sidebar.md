@@ -6,7 +6,7 @@
   - [Linux Command Line - Cheatsheet](https://github.com/Ravi-Upadhyay/linux-playground/wiki/The-Command-Line:-Cheatsheet)
   - [Linux Command Line - Working With Files](https://github.com/Ravi-Upadhyay/linux-playground/wiki/The-Command-Line:-Working-with-Files)
   - [Linux Command Line - Package Management](https://github.com/Ravi-Upadhyay/linux-playground/wiki/The-Command-Line:-Package-Management)
-  - [Linux Command Line - List Processes](https://github.com/Ravi-Upadhyay/linux-playground/wiki/The-Command-Line:-List-Processes)
+  - [Linux Command Line - Processes](https://github.com/Ravi-Upadhyay/linux-playground/wiki/The-Command-Line:-Processes)
 - [Linux Processes](https://github.com/Ravi-Upadhyay/linux-playground/wiki/Linux-Processes)
   - [Process - Metrics & Control](https://github.com/Ravi-Upadhyay/linux-playground/wiki/Linux-Process-Metrics-And-Process-Control)
 - [The VI Editor](https://github.com/Ravi-Upadhyay/linux-playground/wiki/VI-Editor)
