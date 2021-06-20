@@ -6,6 +6,7 @@
 - [Scheduling Future Processes](#scheduling-future-processes)
   - At Utility
   - Cron Utility
+- [Sleep](#sleep)
 
 ## The PS Command<a name="ps-command"></a>
 
@@ -120,6 +121,24 @@ crontab -e
 # can go to /etc/crontab
 vi /etc/crontab
 ````
+___
+
+## Sleep 
+
+- The application can be made to sleep (wait) until it can complete its work. Such a delay might be to mount the backup device and prepare it for writing.
+- **sleep** suspends execution for at least the specified period of time, which can be given as the number of seconds (the default), minutes, hours, or days.
+
+````bash
+# sleep NUMBER[SUFFIX]...
+sleep 10s
+````
+
+- SUFFIX may be:
+  - s for seconds (the default)
+  - m for minutes
+  - h for hours
+  - d for days.
+- Sleep and at are quite different; sleep delays execution for a specific period, while at starts execution at a later time.
 ___
 
 
