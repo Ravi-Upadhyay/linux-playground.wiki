@@ -1,6 +1,7 @@
 # Index
 
 - Software/Packages
+- Personalization
 - Todo List
 - Resources over web
 
@@ -28,10 +29,32 @@ sudo mysql_secure_installation
 
 ___
 
+# Personalization
+
+- Setup/change the default editor
+
+```bash
+$ sudo update-alternatives –config editor
+
+There are 5 alternatives which provide `editor’.
+Selection Alternative
+———————————————–
+1 /usr/bin/vim
+2 /bin/ed
+*+ 3 /bin/nano
+4 /usr/bin/vim.basic
+5 /usr/bin/vim.tiny
+Press enter to keep the default[*], or type selection number
+```
+
+
+___
+
 # Todo List
 
 
 ___
+
 
 # Resources over web
 
