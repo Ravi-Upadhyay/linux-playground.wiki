@@ -113,7 +113,13 @@ You can use the at utility program to execute any non-interactive command at a s
 |DOW	|Day Of Week	|0-6 (0 = Sunday)                 |
 |CMD	|Command	|Any command to be executed       |
 
+````bash
+# open crontab editor to edit existing jobs or create new
+crontab -e
 
+# can go to /etc/crontab
+vi /etc/crontab
+````
 ___
 
 
