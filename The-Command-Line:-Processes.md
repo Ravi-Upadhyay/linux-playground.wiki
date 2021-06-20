@@ -4,6 +4,8 @@
 - [PS TREE Command](#pstree-command)
 - [TOP Command](#top-command)
 - [Scheduling Future Processes](#scheduling-future-processes)
+  - At Utility
+  - Cron Utility
 
 ## The PS Command<a name="ps-command"></a>
 
@@ -84,3 +86,32 @@ The fourth and fifth lines of the top output indicate memory usage, which is div
 |o	 |Interactively select a new sort order in the process list|
 
 ___
+
+## Scheduling Future Processes<a name="scheduling-future-processes"></a>
+
+### At Utility
+
+You can use the at utility program to execute any non-interactive command at a specified time, as illustrated in the diagram:
+
+![Scheduling_Process_In_Future_Using_at](https://github.com/Ravi-Upadhyay/linux-playground/blob/master/LFS101x_Introduction_to_Linux/Assets/Process_Scheduling_Future_At.jpg)
+
+### Cron Utility
+
+- **cron** is a time-based scheduling utility program. It can launch routine background jobs at specific times and/or days on an on-going basis.
+- **cron** is driven by a configuration file called `/etc/crontab` (cron table), which contains the various shell commands that need to be run at the properly scheduled times.
+- There are both system-wide **crontab** files and individual user-based ones.
+- Each line of a **crontab** file represents a job, and is composed of a so-called **CRON expression**, followed by a shell command to execute.
+
+
+|Field	|Description	|Values                           |
+|:------|:--------------|:--------------------------------|
+|MIN	|Minutes	|0 to 59                          |
+|HOUR	|Hour field	|0 to 23                          |
+|DOM	|Day of Month	|1-31                             |
+|MON	|Month field	|1-12                             |
+|DOW	|Day Of Week	|0-6 (0 = Sunday)                 |
+|CMD	|Command	|Any command to be executed       |
+___
+
+
+
