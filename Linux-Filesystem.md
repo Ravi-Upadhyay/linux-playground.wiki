@@ -6,7 +6,7 @@
 
 ___
 
-## Basics<a name="basics"?></a>
+## Basics of Filesystem<a name="basics"></a>
 
 ### Different types of filesystems supported by Linux:
 
