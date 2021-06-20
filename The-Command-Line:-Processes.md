@@ -102,6 +102,7 @@ You can use the at utility program to execute any non-interactive command at a s
 - There are both system-wide **crontab** files and individual user-based ones.
 - Each line of a **crontab** file represents a job, and is composed of a so-called **CRON expression**, followed by a shell command to execute.
 
+#### Each line of the crontab file will contain 6 fields:
 
 |Field	|Description	|Values                           |
 |:------|:--------------|:--------------------------------|
@@ -111,6 +112,8 @@ You can use the at utility program to execute any non-interactive command at a s
 |MON	|Month field	|1-12                             |
 |DOW	|Day Of Week	|0-6 (0 = Sunday)                 |
 |CMD	|Command	|Any command to be executed       |
+
+
 ___
 
 
