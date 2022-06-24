@@ -12,3 +12,4 @@
 - [The VI Editor](https://github.com/Ravi-Upadhyay/linux-playground/wiki/VI-Editor)
 - [Linux Developer Machine Setup](https://github.com/Ravi-Upadhyay/linux-playground/wiki/Dev-Machine-Setup)
   - [Linux - Windows WSL](https://github.com/Ravi-Upadhyay/linux-playground/wiki/Working-with-WSL)
+- [Linux - Packages & Utilities](https://github.com/Ravi-Upadhyay/linux-playground/wiki/Packages-&-Utilities)
