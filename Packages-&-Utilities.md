@@ -30,6 +30,8 @@ The  qpdf  program  is used to convert one PDF file to another equivalent PDF fi
 capable of performing a variety of transformations such as linearization  (also  known  as 
 web  optimization  or fast web viewing), encryption, and decryption of PDF files.  It also has many options for inspecting or checking PDF files, some of which are useful  primarily to PDF developers.
 
+[For more details : https://qpdf.readthedocs.io](https://qpdf.readthedocs.io/en/stable/)
+
 #### Encrypt, Password protect pdf files:
 
 #### qpdf:
@@ -39,6 +41,5 @@ sudo apt install qpdf
 // Help about topic encryption
 qpdf --help=encryption
 ```
-[For more details : https://qpdf.readthedocs.io](https://qpdf.readthedocs.io/en/stable/)
 
 ___
